@@ -3183,5 +3183,54 @@
     "stock": "in_stock",
     "currency": "EUR",
     "checkedAt": "2026-12-11T00:23:04.480Z"
+  },
+  {
+    "offerId": "cybex-gb-avi-spin-moon-black",
+    "price": 609.95,
+    "stock": "in_stock",
+    "currency": "GBP",
+    "checkedAt": "2026-12-12T00:38:52.803Z"
+  },
+  {
+    "offerId": "cybex-gb-cot-s-stormy-blue",
+    "price": 209.95,
+    "stock": "in_stock",
+    "currency": "GBP",
+    "checkedAt": "2026-12-12T00:38:52.803Z"
+  },
+  {
+    "offerId": "cybex-gb-avi-cot-adapter-black",
+    "price": 44.95,
+    "stock": "in_stock",
+    "currency": "GBP",
+    "checkedAt": "2026-12-12T00:38:52.803Z"
+  },
+  {
+    "offerId": "cybex-gb-avi-car-adapter-black",
+    "price": 44.95,
+    "stock": "in_stock",
+    "currency": "GBP",
+    "checkedAt": "2026-12-12T00:38:52.803Z"
+  },
+  {
+    "offerId": "cybex-pt-avi-spin-seashell-beige",
+    "price": 649.95,
+    "stock": "in_stock",
+    "currency": "EUR",
+    "checkedAt": "2026-12-12T00:38:52.803Z"
+  },
+  {
+    "offerId": "cybex-pt-avi-car-adapter-black",
+    "price": 49.95,
+    "stock": "in_stock",
+    "currency": "EUR",
+    "checkedAt": "2026-12-12T00:38:52.803Z"
+  },
+  {
+    "offerId": "cybex-pt-avi-cot-adapter-black",
+    "price": 49.95,
+    "stock": "in_stock",
+    "currency": "EUR",
+    "checkedAt": "2026-12-12T00:38:52.803Z"
   }
 ]
