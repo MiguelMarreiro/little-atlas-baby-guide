@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-15T03:51:43.829Z",
-  "lastSuccessAt": "2026-12-15T03:51:43.829Z",
+  "lastRunAt": "2026-12-16T03:00:12.185Z",
+  "lastSuccessAt": "2026-12-16T03:00:12.185Z",
   "scheduler": "active",
   "deployment": "manual",
   "schedule": "07:23 UTC daily",
@@ -49,7 +49,7 @@
     {
       "id": "unece-r129",
       "name": "UN Regulation No. 129",
-      "lastAttemptAt": "2026-12-15T03:51:56.216Z",
+      "lastAttemptAt": "2026-12-16T03:00:23.555Z",
       "state": "failed",
       "error": "HTTP 403",
       "message": "Automatic access failed. Use the source link for a manual check."
@@ -57,7 +57,7 @@
     {
       "id": "eu-safety-gate",
       "name": "EU Safety Gate",
-      "lastAttemptAt": "2026-12-15T03:51:56.216Z",
+      "lastAttemptAt": "2026-12-16T03:00:23.555Z",
       "state": "failed",
       "error": "Insufficient readable content; manual review required",
       "message": "Automatic access failed. Use the source link for a manual check."
@@ -135,37 +135,13 @@
     {
       "id": "egeszsegvonal-child-travel",
       "name": "Egészségvonal: travelling with children",
-      "lastAttemptAt": "2026-12-15T03:51:56.216Z",
+      "lastAttemptAt": "2026-12-16T03:00:23.555Z",
       "state": "failed",
       "error": "HTTP 403",
       "message": "Automatic access failed. Use the source link for a manual check."
     }
   ],
   "runs": [
-    {
-      "at": "2026-11-14T14:19:38.881Z",
-      "attempted": 17,
-      "succeeded": 13,
-      "failed": 4,
-      "errors": [
-        {
-          "offerId": "outnabout-nipper-v6-summit-black",
-          "error": "Exact product missing or ambiguous"
-        },
-        {
-          "offerId": "outnabout-nipper-v6-sycamore-green",
-          "error": "Exact product missing or ambiguous"
-        },
-        {
-          "offerId": "outnabout-nipper-v6-brambleberry-red",
-          "error": "Exact product missing or ambiguous"
-        },
-        {
-          "offerId": "thule-gb-urban-glide-3-mid-blue",
-          "error": "Exact product missing or ambiguous"
-        }
-      ]
-    },
     {
       "at": "2026-11-15T14:51:28.338Z",
       "attempted": 17,
@@ -1301,13 +1277,61 @@
           "error": "Currency mismatch"
         }
       ]
+    },
+    {
+      "at": "2026-12-16T03:00:12.185Z",
+      "attempted": 17,
+      "succeeded": 7,
+      "failed": 10,
+      "errors": [
+        {
+          "offerId": "cybex-gb-cloud-t-sepia-black",
+          "error": "Exact product missing or ambiguous"
+        },
+        {
+          "offerId": "cybex-gb-base-t-black",
+          "error": "Exact product missing or ambiguous"
+        },
+        {
+          "offerId": "cybex-pt-avi-spin-seashell-beige",
+          "error": "Exact product missing or ambiguous"
+        },
+        {
+          "offerId": "cybex-pt-cloud-t-mirage-grey",
+          "error": "Exact product missing or ambiguous"
+        },
+        {
+          "offerId": "cybex-pt-base-t-black",
+          "error": "Exact product missing or ambiguous"
+        },
+        {
+          "offerId": "outnabout-nipper-v6-summit-black",
+          "error": "Exact product missing or ambiguous"
+        },
+        {
+          "offerId": "outnabout-nipper-v6-sycamore-green",
+          "error": "Exact product missing or ambiguous"
+        },
+        {
+          "offerId": "outnabout-nipper-v6-brambleberry-red",
+          "error": "Exact product missing or ambiguous"
+        },
+        {
+          "offerId": "thule-gb-urban-glide-3-mid-blue",
+          "error": "Exact product missing or ambiguous"
+        },
+        {
+          "offerId": "babygold-pt-cloud-t-base-t-sage",
+          "error": "fetch failed"
+        }
+      ]
     }
   ],
   "health": "warning",
   "counts": {
     "attempted": 17,
-    "succeeded": 6,
-    "failed": 11,
+    "succeeded": 7,
+    "failed": 10,
     "deferred": 0,
     "fxSuccess": true
   },
@@ -1325,11 +1349,11 @@
       "error": "Exact product missing or ambiguous"
     },
     {
-      "offerId": "cybex-pt-base-t-black",
+      "offerId": "cybex-pt-cloud-t-mirage-grey",
       "error": "Exact product missing or ambiguous"
     },
     {
-      "offerId": "cybex-pt-cloud-t-mirage-grey",
+      "offerId": "cybex-pt-base-t-black",
       "error": "Exact product missing or ambiguous"
     },
     {
@@ -1351,23 +1375,19 @@
     {
       "offerId": "babygold-pt-cloud-t-base-t-sage",
       "error": "fetch failed"
-    },
-    {
-      "offerId": "algatec-pt-avi-moss",
-      "error": "Currency mismatch"
     }
   ],
-  "sourceCheckRunAt": "2026-12-15T03:51:56.216Z",
+  "sourceCheckRunAt": "2026-12-16T03:00:23.555Z",
   "recalls": {
-    "lastAttemptAt": "2026-12-15T03:51:58.371Z",
-    "checkedAt": "2026-12-15T03:51:58.371Z",
+    "lastAttemptAt": "2026-12-16T03:00:25.513Z",
+    "checkedAt": "2026-12-16T03:00:25.513Z",
     "source": "https://www.gov.uk/product-safety-alerts-reports-recalls.atom",
     "entriesChecked": 50,
     "matches": [],
     "state": "checked",
     "message": "Checked 50 recent UK feed entries. 0 potential keyword matches. This feed is not the full historical database; EU Safety Gate remains a manual check."
   },
-  "workflowRunId": "49458363650",
+  "workflowRunId": "49706235461",
   "trigger": "schedule",
-  "lastScheduledCheckAt": "2026-12-15T03:51:43.829Z"
+  "lastScheduledCheckAt": "2026-12-16T03:00:12.185Z"
 }
