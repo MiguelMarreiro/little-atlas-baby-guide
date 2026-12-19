@@ -1593,11 +1593,11 @@
       "compatibility": "verified",
       "price": 609.95,
       "stock": "in_stock",
-      "checkedAt": "2026-12-18T14:04:48.507Z",
+      "checkedAt": "2026-12-19T13:24:15.446Z",
       "verification": "retailer",
       "promotion": null,
       "monitoring": "automatic",
-      "lastAttemptAt": "2026-12-18T14:04:48.507Z",
+      "lastAttemptAt": "2026-12-19T13:24:15.446Z",
       "lastError": null
     },
     {
@@ -1634,11 +1634,11 @@
       "compatibility": "verified",
       "price": 209.95,
       "stock": "in_stock",
-      "checkedAt": "2026-12-18T14:04:48.507Z",
+      "checkedAt": "2026-12-19T13:24:15.446Z",
       "verification": "retailer",
       "promotion": null,
       "monitoring": "automatic",
-      "lastAttemptAt": "2026-12-18T14:04:48.507Z",
+      "lastAttemptAt": "2026-12-19T13:24:15.446Z",
       "lastError": null
     },
     {
@@ -1679,7 +1679,7 @@
       "verification": "retailer",
       "promotion": null,
       "monitoring": "automatic",
-      "lastAttemptAt": "2026-12-18T14:04:48.507Z",
+      "lastAttemptAt": "2026-12-19T13:24:15.446Z",
       "lastError": "Exact product missing or ambiguous"
     },
     {
@@ -1720,7 +1720,7 @@
       "verification": "retailer",
       "promotion": null,
       "monitoring": "automatic",
-      "lastAttemptAt": "2026-12-18T14:04:48.507Z",
+      "lastAttemptAt": "2026-12-19T13:24:15.446Z",
       "lastError": "Exact product missing or ambiguous"
     },
     {
@@ -1757,11 +1757,11 @@
       "compatibility": "verified",
       "price": 44.95,
       "stock": "in_stock",
-      "checkedAt": "2026-12-18T14:04:48.507Z",
+      "checkedAt": "2026-12-19T13:24:15.446Z",
       "verification": "retailer",
       "promotion": null,
       "monitoring": "automatic",
-      "lastAttemptAt": "2026-12-18T14:04:48.507Z",
+      "lastAttemptAt": "2026-12-19T13:24:15.446Z",
       "lastError": null
     },
     {
@@ -1798,11 +1798,11 @@
       "compatibility": "verified",
       "price": 44.95,
       "stock": "in_stock",
-      "checkedAt": "2026-12-18T14:04:48.507Z",
+      "checkedAt": "2026-12-19T13:24:15.446Z",
       "verification": "retailer",
       "promotion": null,
       "monitoring": "automatic",
-      "lastAttemptAt": "2026-12-18T14:04:48.507Z",
+      "lastAttemptAt": "2026-12-19T13:24:15.446Z",
       "lastError": null
     },
     {
@@ -1839,11 +1839,11 @@
       "compatibility": "verified",
       "price": 649.95,
       "stock": "in_stock",
-      "checkedAt": "2026-12-18T14:04:48.507Z",
+      "checkedAt": "2026-12-19T13:24:15.446Z",
       "verification": "retailer",
       "promotion": null,
       "monitoring": "automatic",
-      "lastAttemptAt": "2026-12-18T14:04:48.507Z",
+      "lastAttemptAt": "2026-12-19T13:24:15.446Z",
       "lastError": null
     },
     {
@@ -1884,7 +1884,7 @@
       "verification": "retailer",
       "promotion": null,
       "monitoring": "automatic",
-      "lastAttemptAt": "2026-12-18T14:04:48.507Z",
+      "lastAttemptAt": "2026-12-19T13:24:15.446Z",
       "lastError": "Exact product missing or ambiguous"
     },
     {
@@ -1925,7 +1925,7 @@
       "verification": "retailer",
       "promotion": null,
       "monitoring": "automatic",
-      "lastAttemptAt": "2026-12-18T14:04:48.507Z",
+      "lastAttemptAt": "2026-12-19T13:24:15.446Z",
       "lastError": "Exact product missing or ambiguous"
     },
     {
@@ -1962,11 +1962,11 @@
       "compatibility": "verified",
       "price": 49.95,
       "stock": "in_stock",
-      "checkedAt": "2026-12-18T14:04:48.507Z",
+      "checkedAt": "2026-12-19T13:24:15.446Z",
       "verification": "retailer",
       "promotion": null,
       "monitoring": "automatic",
-      "lastAttemptAt": "2026-12-18T14:04:48.507Z",
+      "lastAttemptAt": "2026-12-19T13:24:15.446Z",
       "lastError": null
     },
     {
@@ -2003,11 +2003,11 @@
       "compatibility": "verified",
       "price": 49.95,
       "stock": "in_stock",
-      "checkedAt": "2026-12-18T14:04:48.507Z",
+      "checkedAt": "2026-12-19T13:24:15.446Z",
       "verification": "retailer",
       "promotion": null,
       "monitoring": "automatic",
-      "lastAttemptAt": "2026-12-18T14:04:48.507Z",
+      "lastAttemptAt": "2026-12-19T13:24:15.446Z",
       "lastError": null
     },
     {
@@ -2047,7 +2047,7 @@
       "verification": "retailer",
       "promotion": null,
       "monitoring": "candidate",
-      "lastAttemptAt": "2026-12-18T14:04:48.507Z",
+      "lastAttemptAt": "2026-12-19T13:24:15.446Z",
       "lastError": "Exact product missing or ambiguous"
     },
     {
@@ -2087,7 +2087,7 @@
       "verification": "retailer",
       "promotion": null,
       "monitoring": "candidate",
-      "lastAttemptAt": "2026-12-18T14:04:48.507Z",
+      "lastAttemptAt": "2026-12-19T13:24:15.446Z",
       "lastError": "Exact product missing or ambiguous"
     },
     {
@@ -2127,7 +2127,7 @@
       "verification": "retailer",
       "promotion": null,
       "monitoring": "candidate",
-      "lastAttemptAt": "2026-12-18T14:04:48.507Z",
+      "lastAttemptAt": "2026-12-19T13:24:15.446Z",
       "lastError": "Exact product missing or ambiguous"
     },
     {
@@ -2167,7 +2167,7 @@
       "verification": "retailer",
       "promotion": null,
       "monitoring": "candidate",
-      "lastAttemptAt": "2026-12-18T14:04:48.507Z",
+      "lastAttemptAt": "2026-12-19T13:24:15.446Z",
       "lastError": "Exact product missing or ambiguous"
     },
     {
@@ -2448,7 +2448,7 @@
       "verification": "retailer",
       "promotion": null,
       "monitoring": "automatic",
-      "lastAttemptAt": "2026-12-18T14:04:48.507Z",
+      "lastAttemptAt": "2026-12-19T13:24:15.446Z",
       "lastError": "fetch failed"
     },
     {
@@ -2481,11 +2481,11 @@
       "compatibility": "verified",
       "price": 649.95,
       "stock": "in_stock",
-      "checkedAt": "2026-12-18T14:04:48.507Z",
+      "checkedAt": "2026-12-19T13:24:15.446Z",
       "verification": "retailer",
       "promotion": null,
       "monitoring": "automatic",
-      "lastAttemptAt": "2026-12-18T14:04:48.507Z",
+      "lastAttemptAt": "2026-12-19T13:24:15.446Z",
       "lastError": null
     },
     {
@@ -6550,48 +6550,104 @@
       "stock": "in_stock",
       "currency": "EUR",
       "checkedAt": "2026-12-18T14:04:48.507Z"
+    },
+    {
+      "offerId": "cybex-gb-cot-s-stormy-blue",
+      "price": 209.95,
+      "stock": "in_stock",
+      "currency": "GBP",
+      "checkedAt": "2026-12-19T13:24:15.446Z"
+    },
+    {
+      "offerId": "cybex-gb-avi-spin-moon-black",
+      "price": 609.95,
+      "stock": "in_stock",
+      "currency": "GBP",
+      "checkedAt": "2026-12-19T13:24:15.446Z"
+    },
+    {
+      "offerId": "cybex-gb-avi-cot-adapter-black",
+      "price": 44.95,
+      "stock": "in_stock",
+      "currency": "GBP",
+      "checkedAt": "2026-12-19T13:24:15.446Z"
+    },
+    {
+      "offerId": "cybex-gb-avi-car-adapter-black",
+      "price": 44.95,
+      "stock": "in_stock",
+      "currency": "GBP",
+      "checkedAt": "2026-12-19T13:24:15.446Z"
+    },
+    {
+      "offerId": "cybex-pt-avi-spin-seashell-beige",
+      "price": 649.95,
+      "stock": "in_stock",
+      "currency": "EUR",
+      "checkedAt": "2026-12-19T13:24:15.446Z"
+    },
+    {
+      "offerId": "cybex-pt-avi-cot-adapter-black",
+      "price": 49.95,
+      "stock": "in_stock",
+      "currency": "EUR",
+      "checkedAt": "2026-12-19T13:24:15.446Z"
+    },
+    {
+      "offerId": "cybex-pt-avi-car-adapter-black",
+      "price": 49.95,
+      "stock": "in_stock",
+      "currency": "EUR",
+      "checkedAt": "2026-12-19T13:24:15.446Z"
+    },
+    {
+      "offerId": "algatec-pt-avi-moss",
+      "price": 649.95,
+      "stock": "in_stock",
+      "currency": "EUR",
+      "checkedAt": "2026-12-19T13:24:15.446Z"
     }
   ],
   "fx": {
     "base": "EUR",
     "rates": {
       "EUR": 1,
-      "USD": 1.0711,
-      "JPY": 172.65,
-      "CZK": 24.495,
-      "DKK": 7.4758,
-      "GBP": 0.83848,
-      "HUF": 365.68,
-      "PLN": 4.4565,
-      "RON": 5.3492,
-      "SEK": 11.3355,
-      "CHF": 0.9302,
+      "USD": 1.0704,
+      "JPY": 172.87,
+      "CZK": 24.5,
+      "DKK": 7.4756,
+      "GBP": 0.83648,
+      "HUF": 365.7,
+      "PLN": 4.4383,
+      "RON": 5.3497,
+      "SEK": 11.283,
+      "CHF": 0.9293,
       "ISK": 136.4,
-      "NOK": 10.76,
-      "TRY": 54.9552,
-      "AUD": 1.6631,
-      "BRL": 6.1274,
-      "CAD": 1.5465,
-      "CNY": 7.1818,
-      "HKD": 8.3904,
-      "IDR": 19759.17,
-      "ILS": 3.6033,
-      "INR": 98.864,
-      "KRW": 1440.18,
-      "MXN": 21.2684,
-      "MYR": 4.4799,
-      "NZD": 2.0071,
-      "PHP": 68.709,
-      "SGD": 1.3942,
-      "THB": 36.455,
-      "ZAR": 18.9361
+      "NOK": 10.7,
+      "TRY": 55.0372,
+      "AUD": 1.6548,
+      "BRL": 6.0752,
+      "CAD": 1.5453,
+      "CNY": 7.1757,
+      "HKD": 8.3868,
+      "IDR": 19717.36,
+      "ILS": 3.5508,
+      "INR": 98.813,
+      "KRW": 1439.74,
+      "MXN": 21.3959,
+      "MYR": 4.4807,
+      "NZD": 1.9989,
+      "PHP": 68.66,
+      "SGD": 1.3933,
+      "THB": 36.608,
+      "ZAR": 18.9676
     },
-    "date": "2026-12-17",
-    "checkedAt": "2026-12-18T14:04:48.507Z"
+    "date": "2026-12-18",
+    "checkedAt": "2026-12-19T13:24:15.446Z"
   },
   "status": {
-    "lastRunAt": "2026-12-18T14:04:48.507Z",
-    "lastSuccessAt": "2026-12-18T14:04:48.507Z",
+    "lastRunAt": "2026-12-19T13:24:15.446Z",
+    "lastSuccessAt": "2026-12-19T13:24:15.446Z",
     "scheduler": "active",
     "deployment": "manual",
     "schedule": "07:23 UTC daily",
@@ -6610,10 +6666,10 @@
       {
         "id": "outnabout",
         "name": "Out'n'About pushchairs",
-        "lastAttemptAt": "2026-11-18T16:34:56.609Z",
-        "state": "reachable",
-        "error": null,
-        "message": "Page reachable. Accessibility check only; existing evidence has not been re-reviewed.",
+        "lastAttemptAt": "2026-12-19T13:24:27.396Z",
+        "state": "failed",
+        "error": "fetch failed",
+        "message": "Automatic access failed. Use the source link for a manual check.",
         "checkedAt": "2026-11-18T16:34:56.609Z",
         "hash": "0cd21d5eb5ab6c84f14f53188359eb0f14c14710544bd2ce319c2eedcb672596"
       },
@@ -6640,7 +6696,7 @@
       {
         "id": "unece-r129",
         "name": "UN Regulation No. 129",
-        "lastAttemptAt": "2026-12-18T14:05:00.916Z",
+        "lastAttemptAt": "2026-12-19T13:24:27.396Z",
         "state": "failed",
         "error": "HTTP 403",
         "message": "Automatic access failed. Use the source link for a manual check."
@@ -6648,7 +6704,7 @@
       {
         "id": "eu-safety-gate",
         "name": "EU Safety Gate",
-        "lastAttemptAt": "2026-12-18T14:05:00.916Z",
+        "lastAttemptAt": "2026-12-19T13:24:27.396Z",
         "state": "failed",
         "error": "Insufficient readable content; manual review required",
         "message": "Automatic access failed. Use the source link for a manual check."
@@ -6726,45 +6782,13 @@
       {
         "id": "egeszsegvonal-child-travel",
         "name": "Egészségvonal: travelling with children",
-        "lastAttemptAt": "2026-12-18T14:05:00.916Z",
+        "lastAttemptAt": "2026-12-19T13:24:27.396Z",
         "state": "failed",
         "error": "HTTP 404",
         "message": "Automatic access failed. Use the source link for a manual check."
       }
     ],
     "runs": [
-      {
-        "at": "2026-11-18T16:34:29.488Z",
-        "attempted": 17,
-        "succeeded": 11,
-        "failed": 6,
-        "errors": [
-          {
-            "offerId": "cybex-gb-cloud-t-sepia-black",
-            "error": "Exact product missing or ambiguous"
-          },
-          {
-            "offerId": "cybex-gb-base-t-black",
-            "error": "Exact product missing or ambiguous"
-          },
-          {
-            "offerId": "outnabout-nipper-v6-summit-black",
-            "error": "HTTP 404"
-          },
-          {
-            "offerId": "outnabout-nipper-v6-sycamore-green",
-            "error": "HTTP 404"
-          },
-          {
-            "offerId": "outnabout-nipper-v6-brambleberry-red",
-            "error": "HTTP 404"
-          },
-          {
-            "offerId": "thule-gb-urban-glide-3-mid-blue",
-            "error": "Exact product missing or ambiguous"
-          }
-        ]
-      },
       {
         "at": "2026-11-19T16:39:44.468Z",
         "attempted": 17,
@@ -7968,6 +7992,50 @@
             "error": "fetch failed"
           }
         ]
+      },
+      {
+        "at": "2026-12-19T13:24:15.446Z",
+        "attempted": 17,
+        "succeeded": 8,
+        "failed": 9,
+        "errors": [
+          {
+            "offerId": "cybex-gb-base-t-black",
+            "error": "Exact product missing or ambiguous"
+          },
+          {
+            "offerId": "cybex-gb-cloud-t-sepia-black",
+            "error": "Exact product missing or ambiguous"
+          },
+          {
+            "offerId": "cybex-pt-cloud-t-mirage-grey",
+            "error": "Exact product missing or ambiguous"
+          },
+          {
+            "offerId": "cybex-pt-base-t-black",
+            "error": "Exact product missing or ambiguous"
+          },
+          {
+            "offerId": "outnabout-nipper-v6-summit-black",
+            "error": "Exact product missing or ambiguous"
+          },
+          {
+            "offerId": "outnabout-nipper-v6-sycamore-green",
+            "error": "Exact product missing or ambiguous"
+          },
+          {
+            "offerId": "outnabout-nipper-v6-brambleberry-red",
+            "error": "Exact product missing or ambiguous"
+          },
+          {
+            "offerId": "thule-gb-urban-glide-3-mid-blue",
+            "error": "Exact product missing or ambiguous"
+          },
+          {
+            "offerId": "babygold-pt-cloud-t-base-t-sage",
+            "error": "fetch failed"
+          }
+        ]
       }
     ],
     "health": "warning",
@@ -8016,19 +8084,19 @@
         "error": "fetch failed"
       }
     ],
-    "sourceCheckRunAt": "2026-12-18T14:05:00.916Z",
+    "sourceCheckRunAt": "2026-12-19T13:24:27.396Z",
     "recalls": {
-      "lastAttemptAt": "2026-12-18T14:05:03.551Z",
-      "checkedAt": "2026-12-18T14:05:03.551Z",
+      "lastAttemptAt": "2026-12-19T13:24:30.362Z",
+      "checkedAt": "2026-12-19T13:24:30.362Z",
       "source": "https://www.gov.uk/product-safety-alerts-reports-recalls.atom",
       "entriesChecked": 50,
       "matches": [],
       "state": "checked",
       "message": "Checked 50 recent UK feed entries. 0 potential keyword matches. This feed is not the full historical database; EU Safety Gate remains a manual check."
     },
-    "workflowRunId": "50311278424",
+    "workflowRunId": "50492718262",
     "trigger": "schedule",
-    "lastScheduledCheckAt": "2026-12-18T14:04:48.507Z"
+    "lastScheduledCheckAt": "2026-12-19T13:24:15.446Z"
   },
   "baskets": [
     {
@@ -8104,5 +8172,5 @@
       "note": "Carrycot plus and exact car-seat adapter route require complete itemized pricing. Running instructions have a recorded conflict."
     }
   ],
-  "generatedAt": "2026-12-18T14:05:04.021Z"
+  "generatedAt": "2026-12-19T13:24:31.030Z"
 }
