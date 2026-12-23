@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-22T15:07:56.082Z",
-  "lastSuccessAt": "2026-12-22T15:07:56.082Z",
+  "lastRunAt": "2026-12-23T14:59:21.766Z",
+  "lastSuccessAt": "2026-12-23T14:59:21.766Z",
   "scheduler": "active",
   "deployment": "manual",
   "schedule": "07:23 UTC daily",
@@ -19,7 +19,7 @@
     {
       "id": "outnabout",
       "name": "Out'n'About pushchairs",
-      "lastAttemptAt": "2026-12-22T15:08:13.445Z",
+      "lastAttemptAt": "2026-12-23T14:59:33.953Z",
       "state": "failed",
       "error": "fetch failed",
       "message": "Automatic access failed. Use the source link for a manual check.",
@@ -49,7 +49,7 @@
     {
       "id": "unece-r129",
       "name": "UN Regulation No. 129",
-      "lastAttemptAt": "2026-12-22T15:08:13.445Z",
+      "lastAttemptAt": "2026-12-23T14:59:33.953Z",
       "state": "failed",
       "error": "HTTP 403",
       "message": "Automatic access failed. Use the source link for a manual check."
@@ -57,7 +57,7 @@
     {
       "id": "eu-safety-gate",
       "name": "EU Safety Gate",
-      "lastAttemptAt": "2026-12-22T15:08:13.445Z",
+      "lastAttemptAt": "2026-12-23T14:59:33.953Z",
       "state": "failed",
       "error": "Insufficient readable content; manual review required",
       "message": "Automatic access failed. Use the source link for a manual check."
@@ -65,10 +65,10 @@
     {
       "id": "uk-opss-recalls",
       "name": "UK Product Recalls and Alerts (OPSS)",
-      "lastAttemptAt": "2026-12-21T16:58:40.027Z",
-      "checkedAt": "2026-12-21T16:58:40.027Z",
+      "lastAttemptAt": "2026-12-23T14:59:33.953Z",
+      "checkedAt": "2026-12-23T14:59:33.953Z",
       "state": "changed",
-      "hash": "29edba48786e3839e26e6932a38d966ad8edf58ec55b79df7dad334a7f9306dd",
+      "hash": "d4c4fb9dcca1d45e596c8ae74396276e57df2f08aa676d376a01dd9a2aae8b5c",
       "message": "Source reachable. Check exact product and affected batch manually; this is not a full recall clearance.",
       "error": null
     },
@@ -135,45 +135,13 @@
     {
       "id": "egeszsegvonal-child-travel",
       "name": "Egészségvonal: travelling with children",
-      "lastAttemptAt": "2026-12-22T15:08:13.445Z",
+      "lastAttemptAt": "2026-12-23T14:59:33.953Z",
       "state": "failed",
       "error": "HTTP 404",
       "message": "Automatic access failed. Use the source link for a manual check."
     }
   ],
   "runs": [
-    {
-      "at": "2026-11-22T15:29:06.185Z",
-      "attempted": 17,
-      "succeeded": 11,
-      "failed": 6,
-      "errors": [
-        {
-          "offerId": "cybex-gb-cloud-t-sepia-black",
-          "error": "Exact product missing or ambiguous"
-        },
-        {
-          "offerId": "cybex-gb-base-t-black",
-          "error": "Exact product missing or ambiguous"
-        },
-        {
-          "offerId": "outnabout-nipper-v6-summit-black",
-          "error": "Exact product missing or ambiguous"
-        },
-        {
-          "offerId": "outnabout-nipper-v6-sycamore-green",
-          "error": "Exact product missing or ambiguous"
-        },
-        {
-          "offerId": "outnabout-nipper-v6-brambleberry-red",
-          "error": "Exact product missing or ambiguous"
-        },
-        {
-          "offerId": "thule-gb-urban-glide-3-mid-blue",
-          "error": "Exact product missing or ambiguous"
-        }
-      ]
-    },
     {
       "at": "2026-11-23T19:21:12.573Z",
       "attempted": 17,
@@ -1429,6 +1397,50 @@
           "error": "fetch failed"
         }
       ]
+    },
+    {
+      "at": "2026-12-23T14:59:21.766Z",
+      "attempted": 17,
+      "succeeded": 8,
+      "failed": 9,
+      "errors": [
+        {
+          "offerId": "cybex-gb-base-t-black",
+          "error": "Exact product missing or ambiguous"
+        },
+        {
+          "offerId": "cybex-gb-cloud-t-sepia-black",
+          "error": "Exact product missing or ambiguous"
+        },
+        {
+          "offerId": "cybex-pt-cloud-t-mirage-grey",
+          "error": "Exact product missing or ambiguous"
+        },
+        {
+          "offerId": "cybex-pt-base-t-black",
+          "error": "Exact product missing or ambiguous"
+        },
+        {
+          "offerId": "outnabout-nipper-v6-summit-black",
+          "error": "Exact product missing or ambiguous"
+        },
+        {
+          "offerId": "outnabout-nipper-v6-sycamore-green",
+          "error": "Exact product missing or ambiguous"
+        },
+        {
+          "offerId": "outnabout-nipper-v6-brambleberry-red",
+          "error": "Exact product missing or ambiguous"
+        },
+        {
+          "offerId": "thule-gb-urban-glide-3-mid-blue",
+          "error": "Exact product missing or ambiguous"
+        },
+        {
+          "offerId": "babygold-pt-cloud-t-base-t-sage",
+          "error": "fetch failed"
+        }
+      ]
     }
   ],
   "health": "warning",
@@ -1449,11 +1461,11 @@
       "error": "Exact product missing or ambiguous"
     },
     {
-      "offerId": "cybex-pt-base-t-black",
+      "offerId": "cybex-pt-cloud-t-mirage-grey",
       "error": "Exact product missing or ambiguous"
     },
     {
-      "offerId": "cybex-pt-cloud-t-mirage-grey",
+      "offerId": "cybex-pt-base-t-black",
       "error": "Exact product missing or ambiguous"
     },
     {
@@ -1477,17 +1489,17 @@
       "error": "fetch failed"
     }
   ],
-  "sourceCheckRunAt": "2026-12-22T15:08:13.445Z",
+  "sourceCheckRunAt": "2026-12-23T14:59:33.953Z",
   "recalls": {
-    "lastAttemptAt": "2026-12-22T15:08:16.449Z",
-    "checkedAt": "2026-12-22T15:08:16.449Z",
+    "lastAttemptAt": "2026-12-23T14:59:36.643Z",
+    "checkedAt": "2026-12-23T14:59:36.643Z",
     "source": "https://www.gov.uk/product-safety-alerts-reports-recalls.atom",
     "entriesChecked": 50,
     "matches": [],
     "state": "checked",
     "message": "Checked 50 recent UK feed entries. 0 potential keyword matches. This feed is not the full historical database; EU Safety Gate remains a manual check."
   },
-  "workflowRunId": "51091241977",
+  "workflowRunId": "51362643947",
   "trigger": "schedule",
-  "lastScheduledCheckAt": "2026-12-22T15:07:56.082Z"
+  "lastScheduledCheckAt": "2026-12-23T14:59:21.766Z"
 }
