@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-29T15:52:42.958Z",
-  "lastSuccessAt": "2026-12-29T15:52:42.958Z",
+  "lastRunAt": "2026-12-30T15:19:41.676Z",
+  "lastSuccessAt": "2026-12-30T15:19:41.676Z",
   "scheduler": "active",
   "deployment": "manual",
   "schedule": "07:23 UTC daily",
@@ -19,7 +19,7 @@
     {
       "id": "outnabout",
       "name": "Out'n'About pushchairs",
-      "lastAttemptAt": "2026-12-29T15:52:55.965Z",
+      "lastAttemptAt": "2026-12-30T15:19:51.382Z",
       "state": "failed",
       "error": "fetch failed",
       "message": "Automatic access failed. Use the source link for a manual check.",
@@ -49,7 +49,7 @@
     {
       "id": "unece-r129",
       "name": "UN Regulation No. 129",
-      "lastAttemptAt": "2026-12-29T15:52:55.965Z",
+      "lastAttemptAt": "2026-12-30T15:19:51.382Z",
       "state": "failed",
       "error": "HTTP 403",
       "message": "Automatic access failed. Use the source link for a manual check."
@@ -57,7 +57,7 @@
     {
       "id": "eu-safety-gate",
       "name": "EU Safety Gate",
-      "lastAttemptAt": "2026-12-29T15:52:55.965Z",
+      "lastAttemptAt": "2026-12-30T15:19:51.382Z",
       "state": "failed",
       "error": "Insufficient readable content; manual review required",
       "message": "Automatic access failed. Use the source link for a manual check."
@@ -65,10 +65,10 @@
     {
       "id": "uk-opss-recalls",
       "name": "UK Product Recalls and Alerts (OPSS)",
-      "lastAttemptAt": "2026-12-28T17:57:28.299Z",
-      "checkedAt": "2026-12-28T17:57:28.299Z",
+      "lastAttemptAt": "2026-12-30T15:19:51.382Z",
+      "checkedAt": "2026-12-30T15:19:51.382Z",
       "state": "changed",
-      "hash": "e8082427e2961074e60c7f657f651c9a681c0eca78db4cd96d6de11a4aae6a77",
+      "hash": "fdf7c9a70f6368bd2aa64809ae351dc63c8f0badd5c119dd385ff37694b3792f",
       "message": "Source reachable. Check exact product and affected batch manually; this is not a full recall clearance.",
       "error": null
     },
@@ -135,53 +135,13 @@
     {
       "id": "egeszsegvonal-child-travel",
       "name": "Egészségvonal: travelling with children",
-      "lastAttemptAt": "2026-12-29T15:52:55.965Z",
+      "lastAttemptAt": "2026-12-30T15:19:51.382Z",
       "state": "failed",
       "error": "HTTP 404",
       "message": "Automatic access failed. Use the source link for a manual check."
     }
   ],
   "runs": [
-    {
-      "at": "2026-11-29T16:23:22.100Z",
-      "attempted": 17,
-      "succeeded": 9,
-      "failed": 8,
-      "errors": [
-        {
-          "offerId": "cybex-gb-base-t-black",
-          "error": "Exact product missing or ambiguous"
-        },
-        {
-          "offerId": "cybex-gb-cloud-t-sepia-black",
-          "error": "Exact product missing or ambiguous"
-        },
-        {
-          "offerId": "cybex-pt-cloud-t-mirage-grey",
-          "error": "Exact product missing or ambiguous"
-        },
-        {
-          "offerId": "cybex-pt-base-t-black",
-          "error": "Exact product missing or ambiguous"
-        },
-        {
-          "offerId": "outnabout-nipper-v6-summit-black",
-          "error": "Exact product missing or ambiguous"
-        },
-        {
-          "offerId": "outnabout-nipper-v6-sycamore-green",
-          "error": "Exact product missing or ambiguous"
-        },
-        {
-          "offerId": "thule-gb-urban-glide-3-mid-blue",
-          "error": "HTTP 403"
-        },
-        {
-          "offerId": "outnabout-nipper-v6-brambleberry-red",
-          "error": "Exact product missing or ambiguous"
-        }
-      ]
-    },
     {
       "at": "2026-11-30T20:23:28.580Z",
       "attempted": 17,
@@ -1465,6 +1425,50 @@
           "error": "fetch failed"
         }
       ]
+    },
+    {
+      "at": "2026-12-30T15:19:41.676Z",
+      "attempted": 17,
+      "succeeded": 8,
+      "failed": 9,
+      "errors": [
+        {
+          "offerId": "cybex-gb-cloud-t-sepia-black",
+          "error": "Exact product missing or ambiguous"
+        },
+        {
+          "offerId": "cybex-gb-base-t-black",
+          "error": "Exact product missing or ambiguous"
+        },
+        {
+          "offerId": "cybex-pt-base-t-black",
+          "error": "Exact product missing or ambiguous"
+        },
+        {
+          "offerId": "cybex-pt-cloud-t-mirage-grey",
+          "error": "Exact product missing or ambiguous"
+        },
+        {
+          "offerId": "outnabout-nipper-v6-summit-black",
+          "error": "Exact product missing or ambiguous"
+        },
+        {
+          "offerId": "outnabout-nipper-v6-sycamore-green",
+          "error": "Exact product missing or ambiguous"
+        },
+        {
+          "offerId": "outnabout-nipper-v6-brambleberry-red",
+          "error": "Exact product missing or ambiguous"
+        },
+        {
+          "offerId": "thule-gb-urban-glide-3-mid-blue",
+          "error": "Exact product missing or ambiguous"
+        },
+        {
+          "offerId": "babygold-pt-cloud-t-base-t-sage",
+          "error": "fetch failed"
+        }
+      ]
     }
   ],
   "health": "warning",
@@ -1485,11 +1489,11 @@
       "error": "Exact product missing or ambiguous"
     },
     {
-      "offerId": "cybex-pt-cloud-t-mirage-grey",
+      "offerId": "cybex-pt-base-t-black",
       "error": "Exact product missing or ambiguous"
     },
     {
-      "offerId": "cybex-pt-base-t-black",
+      "offerId": "cybex-pt-cloud-t-mirage-grey",
       "error": "Exact product missing or ambiguous"
     },
     {
@@ -1513,17 +1517,17 @@
       "error": "fetch failed"
     }
   ],
-  "sourceCheckRunAt": "2026-12-29T15:52:55.965Z",
+  "sourceCheckRunAt": "2026-12-30T15:19:51.382Z",
   "recalls": {
-    "lastAttemptAt": "2026-12-29T15:52:59.189Z",
-    "checkedAt": "2026-12-29T15:52:59.189Z",
+    "lastAttemptAt": "2026-12-30T15:19:54.303Z",
+    "checkedAt": "2026-12-30T15:19:54.303Z",
     "source": "https://www.gov.uk/product-safety-alerts-reports-recalls.atom",
     "entriesChecked": 50,
     "matches": [],
     "state": "checked",
     "message": "Checked 50 recent UK feed entries. 0 potential keyword matches. This feed is not the full historical database; EU Safety Gate remains a manual check."
   },
-  "workflowRunId": "52557116807",
+  "workflowRunId": "52779280991",
   "trigger": "schedule",
-  "lastScheduledCheckAt": "2026-12-29T15:52:42.958Z"
+  "lastScheduledCheckAt": "2026-12-30T15:19:41.676Z"
 }
