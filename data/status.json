@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-31T15:29:51.398Z",
-  "lastSuccessAt": "2026-12-31T15:29:51.398Z",
+  "lastRunAt": "2027-01-01T15:55:23.426Z",
+  "lastSuccessAt": "2027-01-01T15:55:23.426Z",
   "scheduler": "active",
   "deployment": "manual",
   "schedule": "07:23 UTC daily",
@@ -9,17 +9,17 @@
     {
       "id": "thule-strollers",
       "name": "Thule strollers",
-      "lastAttemptAt": "2026-12-02T04:43:50.626Z",
-      "checkedAt": "2026-12-02T04:43:50.626Z",
+      "lastAttemptAt": "2027-01-01T15:55:34.283Z",
+      "checkedAt": "2027-01-01T15:55:34.283Z",
       "state": "changed",
-      "hash": "99e4816fe48f47a0c70883a263759d2731d0d8545ef8b0f5564f273d44048e50",
+      "hash": "128ac36b135486d01e45eccbcbb11e8c34e9d5d806f964740a52c86ab5233dbe",
       "message": "Page content changed. Editorial review required before updating any published claim.",
       "error": null
     },
     {
       "id": "outnabout",
       "name": "Out'n'About pushchairs",
-      "lastAttemptAt": "2026-12-31T15:29:59.554Z",
+      "lastAttemptAt": "2027-01-01T15:55:34.283Z",
       "state": "failed",
       "error": "fetch failed",
       "message": "Automatic access failed. Use the source link for a manual check.",
@@ -29,27 +29,27 @@
     {
       "id": "mountain-buggy",
       "name": "Mountain Buggy",
-      "lastAttemptAt": "2026-12-02T04:43:50.626Z",
-      "state": "reachable",
+      "lastAttemptAt": "2027-01-01T15:55:34.283Z",
+      "state": "changed",
       "error": null,
-      "message": "Page reachable. Accessibility check only; existing evidence has not been re-reviewed.",
-      "checkedAt": "2026-12-02T04:43:50.626Z",
-      "hash": "873c178986851d2c3fc65e654a65ba1eb27b8542fb5392818d79f2bee8b1bc89"
+      "message": "Page content changed. Editorial review required before updating any published claim.",
+      "checkedAt": "2027-01-01T15:55:34.283Z",
+      "hash": "aace74c8fae7025b9fb3b6fcf2754e937437ab847d2188d43d45db7410f569e7"
     },
     {
       "id": "cybex-cloud-t",
       "name": "CYBEX Cloud T i-Size",
-      "lastAttemptAt": "2026-12-02T04:43:50.626Z",
-      "checkedAt": "2026-12-02T04:43:50.626Z",
+      "lastAttemptAt": "2027-01-01T15:55:34.283Z",
+      "checkedAt": "2027-01-01T15:55:34.283Z",
       "state": "changed",
-      "hash": "279e1123d8470ebaa58f4c9643df3abea224bc20bcd66a69500ae0d0217b6403",
+      "hash": "c9a7605693cef5fb39b18c48d9057034a5f9fba27db11eb5c3907cfab0e51ba9",
       "message": "Page content changed. Editorial review required before updating any published claim.",
       "error": null
     },
     {
       "id": "unece-r129",
       "name": "UN Regulation No. 129",
-      "lastAttemptAt": "2026-12-31T15:29:59.554Z",
+      "lastAttemptAt": "2027-01-01T15:55:34.283Z",
       "state": "failed",
       "error": "HTTP 403",
       "message": "Automatic access failed. Use the source link for a manual check."
@@ -57,7 +57,7 @@
     {
       "id": "eu-safety-gate",
       "name": "EU Safety Gate",
-      "lastAttemptAt": "2026-12-31T15:29:59.554Z",
+      "lastAttemptAt": "2027-01-01T15:55:34.283Z",
       "state": "failed",
       "error": "Insufficient readable content; manual review required",
       "message": "Automatic access failed. Use the source link for a manual check."
@@ -65,8 +65,8 @@
     {
       "id": "uk-opss-recalls",
       "name": "UK Product Recalls and Alerts (OPSS)",
-      "lastAttemptAt": "2026-12-31T15:29:59.554Z",
-      "checkedAt": "2026-12-31T15:29:59.554Z",
+      "lastAttemptAt": "2027-01-01T15:55:34.283Z",
+      "checkedAt": "2027-01-01T15:55:34.283Z",
       "state": "changed",
       "hash": "fdf7c9a70f6368bd2aa64809ae351dc63c8f0badd5c119dd385ff37694b3792f",
       "message": "Source reachable. Check exact product and affected batch manually; this is not a full recall clearance.",
@@ -75,28 +75,28 @@
     {
       "id": "adac-cloud-t-base-t",
       "name": "ADAC child seat test: Cybex Cloud T + Base T",
-      "lastAttemptAt": "2026-12-02T04:43:50.626Z",
-      "checkedAt": "2026-12-02T04:43:50.626Z",
+      "lastAttemptAt": "2027-01-01T15:55:34.283Z",
+      "checkedAt": "2027-01-01T15:55:34.283Z",
       "state": "changed",
-      "hash": "b36ffe6e32ce91f336e5ecb93cb3413d612a9dd22b4ccb77cd7dd57245b60124",
+      "hash": "f574022198676f191ffde56a9e6c66d1beddfe6aa93966408db0ae416600fd00",
       "message": "Page content changed. Editorial review required before updating any published claim.",
       "error": null
     },
     {
       "id": "which-pushchair-methodology",
       "name": "Which? pushchair testing methodology",
-      "lastAttemptAt": "2026-12-02T04:43:50.626Z",
-      "checkedAt": "2026-12-02T04:43:50.626Z",
+      "lastAttemptAt": "2027-01-01T15:55:34.283Z",
+      "checkedAt": "2027-01-01T15:55:34.283Z",
       "state": "changed",
-      "hash": "6feff33a7ac848fe88ab9c6e50f0a584fef3a573b84724aeca6af6829dab126a",
+      "hash": "6c2002afa1dfcd76d384d8c5a69a24ca4cf560351dfba8b8d3379cac6063931a",
       "message": "Page content changed. Editorial review required before updating any published claim.",
       "error": null
     },
     {
       "id": "nhs-car-seat",
       "name": "NHS: choosing a baby car seat",
-      "lastAttemptAt": "2026-12-02T04:43:50.626Z",
-      "checkedAt": "2026-12-02T04:43:50.626Z",
+      "lastAttemptAt": "2027-01-01T15:55:34.283Z",
+      "checkedAt": "2027-01-01T15:55:34.283Z",
       "state": "reachable",
       "hash": "ec88b48b73c904054d599cf7b549fd52799e46f7928f8c3d3cf143b1c9cd88af",
       "message": "Page reachable. Accessibility check only; existing evidence has not been re-reviewed.",
@@ -105,18 +105,18 @@
     {
       "id": "deco-pushchair-guide",
       "name": "DECO PROteste: choosing a pushchair",
-      "lastAttemptAt": "2026-12-02T04:43:50.626Z",
-      "checkedAt": "2026-12-02T04:43:50.626Z",
+      "lastAttemptAt": "2027-01-01T15:55:34.283Z",
+      "checkedAt": "2027-01-01T15:55:34.283Z",
       "state": "changed",
-      "hash": "1a7e6af9f9f754bafaeaebc825c123b5b409c22eba5b781c87a9df10131d4eca",
+      "hash": "afc8919c422559acd79ee970dec7966e49a4d8f540cfae00d9e2944ee4485ea5",
       "message": "Page content changed. Editorial review required before updating any published claim.",
       "error": null
     },
     {
       "id": "dgs-child-accident-prevention",
       "name": "DGS: preventing accidents in children",
-      "lastAttemptAt": "2026-12-02T04:43:50.626Z",
-      "checkedAt": "2026-12-02T04:43:50.626Z",
+      "lastAttemptAt": "2027-01-01T15:55:34.283Z",
+      "checkedAt": "2027-01-01T15:55:34.283Z",
       "state": "changed",
       "hash": "07547e441c2e44b5a7596540f97df22d576880c137360029cad436331f4a962e",
       "message": "Page content changed. Editorial review required before updating any published claim.",
@@ -125,8 +125,8 @@
     {
       "id": "apsi-car-seat",
       "name": "APSI: choosing a suitable car seat",
-      "lastAttemptAt": "2026-12-02T04:43:50.626Z",
-      "checkedAt": "2026-12-02T04:43:50.626Z",
+      "lastAttemptAt": "2027-01-01T15:55:34.283Z",
+      "checkedAt": "2027-01-01T15:55:34.283Z",
       "state": "reachable",
       "hash": "06c3537ef2d7063751f1dd1e697cf73101414360b8a7a767ab11b5a60bee1506",
       "message": "Page reachable. Accessibility check only; existing evidence has not been re-reviewed.",
@@ -135,53 +135,13 @@
     {
       "id": "egeszsegvonal-child-travel",
       "name": "Egészségvonal: travelling with children",
-      "lastAttemptAt": "2026-12-31T15:29:59.554Z",
+      "lastAttemptAt": "2027-01-01T15:55:34.283Z",
       "state": "failed",
       "error": "HTTP 404",
       "message": "Automatic access failed. Use the source link for a manual check."
     }
   ],
   "runs": [
-    {
-      "at": "2026-12-02T04:43:39.312Z",
-      "attempted": 17,
-      "succeeded": 9,
-      "failed": 8,
-      "errors": [
-        {
-          "offerId": "cybex-gb-base-t-black",
-          "error": "Exact product missing or ambiguous"
-        },
-        {
-          "offerId": "cybex-gb-cloud-t-sepia-black",
-          "error": "Exact product missing or ambiguous"
-        },
-        {
-          "offerId": "cybex-pt-base-t-black",
-          "error": "Exact product missing or ambiguous"
-        },
-        {
-          "offerId": "cybex-pt-cloud-t-mirage-grey",
-          "error": "Exact product missing or ambiguous"
-        },
-        {
-          "offerId": "outnabout-nipper-v6-sycamore-green",
-          "error": "Exact product missing or ambiguous"
-        },
-        {
-          "offerId": "outnabout-nipper-v6-summit-black",
-          "error": "Exact product missing or ambiguous"
-        },
-        {
-          "offerId": "outnabout-nipper-v6-brambleberry-red",
-          "error": "Exact product missing or ambiguous"
-        },
-        {
-          "offerId": "thule-gb-urban-glide-3-mid-blue",
-          "error": "Exact product missing or ambiguous"
-        }
-      ]
-    },
     {
       "at": "2026-12-03T09:13:04.149Z",
       "attempted": 17,
@@ -1477,6 +1437,54 @@
           "error": "HTTP 403"
         }
       ]
+    },
+    {
+      "at": "2027-01-01T15:55:23.426Z",
+      "attempted": 17,
+      "succeeded": 7,
+      "failed": 10,
+      "errors": [
+        {
+          "offerId": "cybex-gb-cloud-t-sepia-black",
+          "error": "Exact product missing or ambiguous"
+        },
+        {
+          "offerId": "cybex-gb-base-t-black",
+          "error": "Exact product missing or ambiguous"
+        },
+        {
+          "offerId": "cybex-pt-avi-spin-seashell-beige",
+          "error": "Exact product missing or ambiguous"
+        },
+        {
+          "offerId": "cybex-pt-base-t-black",
+          "error": "Exact product missing or ambiguous"
+        },
+        {
+          "offerId": "cybex-pt-cloud-t-mirage-grey",
+          "error": "Exact product missing or ambiguous"
+        },
+        {
+          "offerId": "outnabout-nipper-v6-summit-black",
+          "error": "Exact product missing or ambiguous"
+        },
+        {
+          "offerId": "outnabout-nipper-v6-sycamore-green",
+          "error": "Exact product missing or ambiguous"
+        },
+        {
+          "offerId": "outnabout-nipper-v6-brambleberry-red",
+          "error": "Exact product missing or ambiguous"
+        },
+        {
+          "offerId": "thule-gb-urban-glide-3-mid-blue",
+          "error": "Exact product missing or ambiguous"
+        },
+        {
+          "offerId": "babygold-pt-cloud-t-base-t-sage",
+          "error": "fetch failed"
+        }
+      ]
     }
   ],
   "health": "warning",
@@ -1494,6 +1502,10 @@
     },
     {
       "offerId": "cybex-gb-base-t-black",
+      "error": "Exact product missing or ambiguous"
+    },
+    {
+      "offerId": "cybex-pt-avi-spin-seashell-beige",
       "error": "Exact product missing or ambiguous"
     },
     {
@@ -1523,23 +1535,19 @@
     {
       "offerId": "babygold-pt-cloud-t-base-t-sage",
       "error": "fetch failed"
-    },
-    {
-      "offerId": "algatec-pt-avi-moss",
-      "error": "HTTP 403"
     }
   ],
-  "sourceCheckRunAt": "2026-12-31T15:29:59.554Z",
+  "sourceCheckRunAt": "2027-01-01T15:55:34.283Z",
   "recalls": {
-    "lastAttemptAt": "2026-12-31T15:30:02.330Z",
-    "checkedAt": "2026-12-31T15:30:02.330Z",
+    "lastAttemptAt": "2027-01-01T15:55:44.067Z",
+    "checkedAt": "2027-01-01T15:55:44.067Z",
     "source": "https://www.gov.uk/product-safety-alerts-reports-recalls.atom",
     "entriesChecked": 50,
     "matches": [],
     "state": "checked",
     "message": "Checked 50 recent UK feed entries. 0 potential keyword matches. This feed is not the full historical database; EU Safety Gate remains a manual check."
   },
-  "workflowRunId": "52990846675",
+  "workflowRunId": "53161995137",
   "trigger": "schedule",
-  "lastScheduledCheckAt": "2026-12-31T15:29:51.398Z"
+  "lastScheduledCheckAt": "2027-01-01T15:55:23.426Z"
 }
